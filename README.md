@@ -71,7 +71,7 @@ app/
   models/               12 张表的 ORM 模型与中间表
   routers/              auth（认证）、book（图书）
   Schemas/              register（注册入参）、book（图书入参 / 出参）
-static/                 前端预览页：login.html 登录 + preview.html 主应用（mock 数据）
+static/                 前端预览页：preview.html 主应用（登录后，mock 数据）
 ```
 
 ## 说明
