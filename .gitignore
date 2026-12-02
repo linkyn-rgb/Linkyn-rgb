@@ -19,3 +19,6 @@ uvicorn.log
 .vscode/
 .DS_Store
 Thumbs.db
+
+# 前端历史备份（只保留 preview.html / login.html 两个正式文件）
+static/preview_备份_*.html
